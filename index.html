@@ -11,7 +11,7 @@ footer{padding:15px 5%;border-top:1px solid #1a2b43;display:flex;justify-content
 a{color:#53e7cc;text-underline-offset:4px}output{position:absolute;inset:0;place-content:center;text-align:center;background:#0a111f;color:#ffad55}output:not([hidden]){display:grid}
 </style>
 <main><canvas id="unity-canvas" tabindex="0" aria-label="Lumen Relay. Click a tile to toggle it and its neighbours. Z to undo, R to reset."></canvas><output>Loading Lumen Relay…</output></main>
-<footer><a href="https://github.com/megaaivantrack-commits">Avinir Nikolaev</a><a href="https://github.com/megaaivantrack-commits/lumen-relay">Source on GitHub ↗</a></footer>
+<footer><a href="https://github.com/avinir-nikolaev">Avinir Nikolaev</a><a href="https://github.com/avinir-nikolaev/lumen-relay">Source on GitHub ↗</a></footer>
 <script src="Build/site.loader.js?v=2"></script>
 <script>
 const statusLine=document.querySelector('output'),canvas=document.querySelector('canvas');
@@ -24,4 +24,3 @@ createUnityInstance(canvas,{
 .catch(()=>{statusLine.textContent="Could not load the game. Check WebGL 2 support and reload."});
 </script>
 </html>
-
