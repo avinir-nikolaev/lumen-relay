@@ -1,4 +1,4 @@
-<a href="https://megaaivantrack-commits.github.io/lumen-relay/">
+<a href="https://avinir-nikolaev.github.io/lumen-relay/">
 <picture>
   <source media="(max-width: 650px)" srcset="Docs~/cover-mobile.svg">
   <img src="Docs~/cover.svg" width="100%" alt="Lumen Relay">
@@ -7,9 +7,9 @@
 
 Switch off every amber diamond. Each click flips a tile and its four orthogonal neighbours. Five circuits, unlimited undo, no timer.
 
-**[Play Lumen Relay in your browser](https://megaaivantrack-commits.github.io/lumen-relay/)**
+**[Play Lumen Relay in your browser](https://avinir-nikolaev.github.io/lumen-relay/)**
 
-[![Core checks](https://github.com/megaaivantrack-commits/lumen-relay/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/lumen-relay/actions/workflows/checks.yml)
+[![Core checks](https://github.com/avinir-nikolaev/lumen-relay/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/lumen-relay/actions/workflows/checks.yml)
 
 ### Play in Unity
 
