@@ -1,8 +1,11 @@
-# Lumen Relay
+<a href="https://megaaivantrack-commits.github.io/lumen-relay/">
+<picture>
+  <source media="(max-width: 650px)" srcset="Docs~/cover-mobile.svg">
+  <img src="Docs~/cover.svg" width="100%" alt="Lumen Relay">
+</picture>
+</a>
 
 Switch off every amber diamond. Each click flips a tile and its four orthogonal neighbours. Five circuits, unlimited undo, no timer.
-
-<img src="preview.png" alt="Opening puzzle with amber lights on a five by five board" width="600">
 
 **[Play Lumen Relay in your browser](https://megaaivantrack-commits.github.io/lumen-relay/)**
 
