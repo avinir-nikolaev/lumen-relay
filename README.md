@@ -6,6 +6,8 @@ Switch off every amber diamond. Each click flips a tile and its four orthogonal 
 
 **[Play Lumen Relay in your browser](https://megaaivantrack-commits.github.io/lumen-relay/)**
 
+[![Core checks](https://github.com/megaaivantrack-commits/lumen-relay/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/lumen-relay/actions/workflows/checks.yml)
+
 ### Play in Unity
 
 Open the repository root in Unity Hub with **6000.6.3f1**, open [Relay.unity](Assets/Relay.unity) and press Play. Click a tile, press **Z** to undo or **R** to restart. Click or press **Space** after clearing a circuit.
@@ -22,4 +24,3 @@ Counting from the top left, try row 2 columns 2 and 4, then row 4 column 3.
 [Relay.cs](Assets/Relay.cs) connects the model to scene references. All geometry, text and the camera are serialized in the scene. No setup scripts are needed.
 
 Run `dotnet run --project Checks~` with .NET 10 to check all 625 tile pairs and replay a randomized undo history. These checks exercise the model only.
-
